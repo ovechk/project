@@ -1,0 +1,32 @@
+[08.12.2026 23:21:35,71] --------whoami-------- 
+dell5520\anastasiia ovechkina
+[08.12.2026 23:21:35,75] --------whoami-------- 
+[08.12.2026 23:21:35,80] Waiting for Runner.Listener.exe (1808) to complete 
+Runner.Listener.exe           1808 Console                    8    56 028 КБ
+[08.12.2026 23:21:36,34] Process 1808 still running, check again after 1 second. 
+Runner.Listener.exe           1808 Console                    8    57 552 КБ
+[08.12.2026 23:21:37,61] Process 1808 still running, check again after 1 second. 
+Runner.Listener.exe           1808 Console                    8    57 552 КБ
+[08.12.2026 23:21:38,87] Process 1808 still running, check again after 1 second. 
+Runner.Listener.exe           1808 Console                    8    57 552 КБ
+[08.12.2026 23:21:40,13] Process 1808 still running, check again after 1 second. 
+Runner.Listener.exe           1808 Console                    8    57 552 КБ
+[08.12.2026 23:21:41,42] Process 1808 still running, check again after 1 second. 
+Runner.Listener.exe           1808 Console                    8    57 492 КБ
+[08.12.2026 23:21:42,70] Process 1808 still running, check again after 1 second. 
+Runner.Listener.exe           1808 Console                    8    54 220 КБ
+[08.12.2026 23:21:44,00] Process 1808 still running, check again after 1 second. 
+[08.12.2026 23:21:45,29] Process 1808 finished running 
+[08.12.2026 23:21:45,29] Sleep 1 more second to make sure process exited 
+[08.12.2026 23:21:46,36] Re-organize folders 
+[08.12.2026 23:21:46,47] move "C:\Users\Anastasiia Ovechkina\project\actions-runner\bin" "C:\Users\Anastasiia Ovechkina\project\actions-runner\bin.2.338.0" 
+        1 папок перемещено.
+[08.12.2026 23:21:46,64] move "C:\Users\Anastasiia Ovechkina\project\actions-runner\externals" "C:\Users\Anastasiia Ovechkina\project\actions-runner\externals.2.338.0" 
+        1 папок перемещено.
+[08.12.2026 23:21:46,67] Create junction bin folder 
+соединение создано для C:\Users\Anastasiia Ovechkina\project\actions-runner\bin <<===>> C:\Users\Anastasiia Ovechkina\project\actions-runner\bin.2.338.2
+[08.12.2026 23:21:46,71] Create junction externals folder 
+соединение создано для C:\Users\Anastasiia Ovechkina\project\actions-runner\externals <<===>> C:\Users\Anastasiia Ovechkina\project\actions-runner\externals.2.338.2
+[08.12.2026 23:21:46,76] Update succeed 
+[08.12.2026 23:21:46,78] update.finished file creation succeed 
+[08.12.2026 23:21:46,81] Rename "C:\Users\Anastasiia Ovechkina\project\actions-runner\_diag\SelfUpdate-20261208-202135.log" to be "C:\Users\Anastasiia Ovechkina\project\actions-runner\_diag\SelfUpdate-20261208-202135.log.succeed" 

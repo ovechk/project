@@ -1,0 +1,12 @@
+﻿{
+  "repositoryName": "ovechk/project",
+  "pipelineDirectory": "project",
+  "workspaceDirectory": "project\\project",
+  "repositories": {
+    "ovechk/project": {
+      "repositoryPath": "project\\project",
+      "lastRunOn": "10/27/2026 21:44:32 +03:00"
+    }
+  },
+  "lastRunOn": "10/28/2026 14:33:08 +03:00"
+}
